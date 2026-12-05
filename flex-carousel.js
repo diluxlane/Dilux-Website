@@ -4,52 +4,52 @@ export const photo = (id) => `https://images.unsplash.com/${id}?w=1200&q=80&auto
 
 export const DEFAULT_ITEMS = [
   {
-    src: 'Project Images/Cafe Website.png',
-    alt: 'Cafe Website',
-    title: 'Cafe Website',
-    subtitle: 'Editorial Coffee House Experience',
-    description: 'A full-stack cafe management system with an admin portal for orders, menu, and reservations',
-    link: 'https://mochaandmiso.web.app/'
+    src: 'Project Images/zyberlane.webp',
+    alt: 'Zyberlane website',
+    title: 'Zyberlane',
+    subtitle: 'Technology & Innovation',
+    description: 'An independent technology and innovation brand exploring digital experiences, creative design and intelligent business solutions. Founder-led business project.',
+    link: 'https://zyberlane.com'
   },
   {
-    src: 'Project Images/Design Studio.png',
-    alt: 'Design Studio',
-    title: 'Design Studio',
-    subtitle: 'Creative Agency & Brand Identity',
-    description: 'A bold design studio website built to showcase creative services, brand identity, and digital experiences',
-    link: 'https://echo-design-studio-ex.vercel.app/'
+    src: 'Project Images/divine-tattoo.webp',
+    alt: 'Divine Tattoo website',
+    title: 'Divine Tattoo',
+    subtitle: 'Client Website',
+    description: 'A digital experience created for a tattoo business, combining visual identity, service presentation and an accessible online presence. Client project.',
+    link: 'https://divinetattoo.vercel.app'
   },
   {
-    src: 'Project Images/Photographer Portfolio.png',
-    alt: 'Photographer Portfolio',
-    title: 'Photographer Portfolio',
-    subtitle: 'Editorial & Analog Photography',
-    description: 'An analog & editorial photography portfolio showcasing timeless visual stories',
-    link: 'https://julianvance.vercel.app/'
+    src: 'Project Images/freefall.webp',
+    alt: 'Dilux Lane Freefall website',
+    title: 'Dilux Lane Freefall',
+    subtitle: 'Cinematic Web Experience',
+    description: 'A cinematic personal web experiment exploring immersive storytelling, motion and interactive visual transitions. Creative recreation, inspired by Gireesh Kumar Reddy.',
+    link: 'https://dilux-lane-freefall-zyberlane.vercel.app'
   },
   {
-    src: 'Project Images/Portfolio Design.png',
-    alt: 'Portfolio Design',
-    title: 'Portfolio Design',
-    subtitle: 'Minimalist Creative Developer Portfolio',
-    description: 'A sleek, high-performance portfolio crafted with modern typography, fluid interactions, and curated creative work.',
-    link: 'https://echooo.web.app/'
+    src: 'Project Images/prism.webp',
+    alt: 'Zyberlane Prism website',
+    title: 'Zyberlane Prism',
+    subtitle: 'Extended Reality',
+    description: 'A free, privacy-first VR video player for the browser, featuring WebGL, 180/360 degree playback, stereoscopic modes and experimental motion tracking. Experimental technology project.',
+    link: 'https://zyberlane-prism.vercel.app'
   },
   {
-    src: 'Project Images/Portfolio Website.png',
-    alt: 'Portfolio Website',
-    title: 'Portfolio Website',
-    subtitle: 'Personal Developer & Designer Portfolio',
-    description: 'A personal portfolio highlighting full-stack engineering, interactive UI components, and modern web craft.',
-    link: 'https://jishnumondal.vercel.app/'
+    src: 'Project Images/matter.webp',
+    alt: 'Zyberlane Matter website',
+    title: 'Zyberlane Matter',
+    subtitle: 'Interactive Creative Technology',
+    description: 'An interactive WebGL particle lab with webcam hand-tracking, built with MediaPipe. Creative technology experiment.',
+    link: 'https://zyberlane-matter.vercel.app'
   },
   {
-    src: 'Project Images/Sen Cruzo-Client Portfolio.png',
-    alt: 'Sen Cruzo',
-    title: 'Sen Cruzo',
-    subtitle: 'Luxury Architectural & Client Portfolio',
-    description: 'A bespoke editorial portfolio designed for high-profile client presentation, featuring immersive layouts and architectural visual storytelling.',
-    link: 'https://sencruzo.web.app/'
+    src: 'Project Images/cinematic.webp',
+    alt: 'Dilux Lane Cinematic portfolio website',
+    title: 'Cinematic Portfolio',
+    subtitle: 'Personal Cinematic Portfolio',
+    description: 'A cinematic personal portfolio concept exploring frames, showreel presentation and scroll-driven storytelling with licensed stock media.',
+    link: 'https://dilux-lane-cinematic-website-zyberlane.vercel.app'
   }
 ];
 
@@ -1265,3 +1265,4 @@ export function initFlexCarousel(container, options = {}) {
     }
   };
 }
+
