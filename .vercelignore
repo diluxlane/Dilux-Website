@@ -6,3 +6,4 @@ scratch_box.png
 *.tsx
 README.md
 package.json
+# static site, no build step
