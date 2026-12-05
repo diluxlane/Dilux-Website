@@ -1,0 +1,8 @@
+.agents
+extracted
+extracted_zip
+*.zip
+scratch_box.png
+*.tsx
+README.md
+package.json
