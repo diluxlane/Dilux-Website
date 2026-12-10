@@ -1,12 +1,12 @@
-# DILUX — Editorial Creative Portfolio (concept)
+# DILUX — Editorial Portfolio
 
 Adapted by Zyberlane. Inspired by Jishnu Mondal (ECHO).
 
 - Upstream source: https://github.com/Jishnu09-siuu/ECHO-WEBSITE at commit `0b7e98d3663dd8f9b2fe9f13008738a0cf1f2ab5` (tree `44a50518d9834462a6c56fed216cc094561a471f`). The original files and history are kept in the first commits; the adaptation is a separate commit.
 - Rights note: the upstream README names an MIT license, but the pinned tree has no LICENSE file and GitHub reports none. No license is assumed here. Upstream authorship and notices are kept.
-- Concept: the portrait and reference showcases are original ECHO media, not Dilux Lane client work. Contact and checkout are demos: nothing is sent, stored or charged.
+- Note: the portrait and reference showcases are original ECHO media, not client work. Contact and checkout are demos: nothing is sent, stored or charged.
 - Stack: static HTML, Tailwind CDN, vanilla ES modules, OGL.
-- Live: see the repository's Vercel deployment (link added after verification).
+- Live: https://dilux-website-zyberlane.vercel.app
 
 ---
 
