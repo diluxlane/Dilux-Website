@@ -1,0 +1,10 @@
+/* DILUX — opening curtain, first visit only */
+.dlx-ldr{position:fixed;inset:0;z-index:400;background:#FAFAFA;display:grid;place-items:center}
+html.dlx-skip .dlx-ldr{display:none}
+.dlx-ldr__in{display:grid;justify-items:center;gap:22px}
+.dlx-ldr__mark{display:flex;align-items:flex-end;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:clamp(30px,7.2vw,46px);letter-spacing:-0.045em;line-height:1;color:#111}
+.dlx-ldr__dot{display:inline-block;width:.22em;height:.22em;border-radius:999px;background:#111;margin-left:.09em;margin-bottom:.06em}
+.dlx-ldr__bar{display:block;width:min(168px,42vw);height:1px;background:#E2E2E2;overflow:hidden}
+.dlx-ldr__bar i{display:block;height:100%;width:0;background:#111;transform-origin:left center}
+.dlx-ldr__pct{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:10px;font-weight:500;letter-spacing:.32em;text-indent:.32em;color:#8a8a8a;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.dlx-ldr__bar i{transition:none}}
